@@ -28,13 +28,48 @@ For **MAITRI**, our astronaut wellbeing companion, the whole session had to work
 | **PLUTO** | Inspect suspicious websites in an isolated browser and review AI-generated threat assessments. | [Demo](https://plutopuss.vercel.app/) · [Code](https://github.com/Satyansh-edith/plutopuss) |
 | **Habbit** | Track habits alongside journal entries and look for patterns in your mood and routines. | [Demo](https://habbit-gilt-two.vercel.app/) · [Code](https://github.com/Satyansh-edith/Habbit_Tracker_NeoBrutal) |
 
-## My toolkit
+## My tech stack
 
-**Interfaces** &nbsp; `TypeScript` `React` `Next.js` `Tailwind CSS`<br>
-**APIs & data** &nbsp; `Python` `FastAPI` `SQLAlchemy` `SQLite` `MongoDB`<br>
-**Deployment** &nbsp; `Docker` `AWS` `Vercel`
+<div align="center">
 
-## Contributions
+  <p>
+    <strong>Languages</strong><br>
+    <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c" height="44" alt="Python · TypeScript · JavaScript · C++ · C"><br>
+    <sub>Python · TypeScript · JavaScript · C++ · C</sub>
+  </p>
+
+  <p>
+    <strong>Frontend</strong><br>
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" height="44" alt="React · Next.js · Tailwind CSS · HTML · CSS"><br>
+    <sub>React · Next.js · Tailwind CSS · HTML · CSS</sub>
+  </p>
+
+  <p>
+    <strong>Backend &amp; cloud</strong><br>
+    <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,docker,aws" height="44" alt="Node.js · Express · FastAPI · Docker · AWS"><br>
+    <sub>Node.js · Express · FastAPI · Docker · AWS</sub>
+  </p>
+
+  <p>
+    <strong>Databases</strong><br>
+    <img src="https://skillicons.dev/icons?i=mysql,supabase,sqlite,mongodb" height="44" alt="MySQL · Supabase · SQLite · MongoDB"><br>
+    <sub>MySQL · Supabase · SQLite · MongoDB</sub>
+  </p>
+
+  <p>
+    <strong>Delivery</strong><br>
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel" height="44" alt="Git · GitHub · GitHub Actions · Vercel"><br>
+    <sub>Git · GitHub · GitHub Actions · Vercel</sub>
+  </p>
+</div>
+
+I use **SQLAlchemy** for database access in Python and **Playwright** for browser automation.
+
+## My digital footprint
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Satyansh-edith&theme=github_dark" alt="GitHub profile summary" width="100%" />
+
+### Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Satyansh-edith/Satyansh-edith/output/snake-dark.svg" />
