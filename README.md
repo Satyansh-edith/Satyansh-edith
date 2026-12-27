@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://satyanshdubey.vercel.app/"><img src="./assets/chase.gif" alt="Satyansh Dubey — a young developer typing a last-ball cricket chase in Python beside a rain-streaked window" width="100%" /></a>
+  <a href="https://satyanshdubey.vercel.app/"><img src="./assets/study.gif" alt="Satyansh Dubey — a young developer typing and glancing at a bird on his monitor while a cat naps beside him" width="100%" /></a>
 </p>
 
 <p align="center">
