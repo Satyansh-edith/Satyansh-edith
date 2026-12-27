@@ -12,8 +12,36 @@
   <a href="https://www.linkedin.com/in/satyansh-dubey-351714333/">LinkedIn</a>
 </p>
 
+<h2 align="center">Tech stack</h2>
+
 <p align="center">
-  <img src="./assets/tools.svg" width="480" alt="Python, TypeScript, JavaScript, C++, C, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, MySQL, SQLite, MongoDB, Supabase, Docker, AWS, Git, GitHub, GitHub Actions, Vercel">
+  <strong>Languages</strong><br>
+  <img src="./assets/stack-languages.svg" width="300" alt="Python, TypeScript, JavaScript, C++, C">
+</p>
+
+<p align="center">
+  <strong>Frontend</strong><br>
+  <img src="./assets/stack-frontend.svg" width="300" alt="HTML, CSS, React, Next.js, Tailwind CSS">
+</p>
+
+<p align="center">
+  <strong>Backend</strong><br>
+  <img src="./assets/stack-backend.svg" width="180" alt="Node.js, Express, FastAPI">
+</p>
+
+<p align="center">
+  <strong>Databases</strong><br>
+  <img src="./assets/stack-databases.svg" width="240" alt="MySQL, SQLite, MongoDB, Supabase">
+</p>
+
+<p align="center">
+  <strong>Cloud &amp; deployment</strong><br>
+  <img src="./assets/stack-cloud.svg" width="180" alt="Docker, AWS, Vercel">
+</p>
+
+<p align="center">
+  <strong>Version control &amp; CI/CD</strong><br>
+  <img src="./assets/stack-version.svg" width="180" alt="Git, GitHub, GitHub Actions">
 </p>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Satyansh-edith&theme=github_dark" alt="GitHub profile summary" width="100%" />
