@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://satyanshdubey.vercel.app/"><img src="./assets/midnight.svg" alt="Satyansh Dubey — coding at night above the Kolkata skyline" width="100%" /></a>
+  <a href="https://satyanshdubey.vercel.app/"><img src="./assets/commit.svg" alt="Satyansh Dubey — illustrated coder in neon headphones with an animated git commit prompt" width="100%" /></a>
 </p>
 
 <p align="center">
