@@ -10,23 +10,14 @@
 
 <p align="center">
   <a href="https://satyanshdubey.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/satyansh-dubey-351714333/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Satyansh-edith?tab=repositories">All repositories</a>
+  <a href="https://www.linkedin.com/in/satyansh-dubey-351714333/">LinkedIn</a>
 </p>
 
-## What happens when the connection drops?
+## About me
 
-For **MAITRI**, our astronaut wellbeing companion, the whole session had to work offline. I built the FastAPI backend that combines voice and facial expression analysis and saves session history locally in SQLite. Our team took it to the **Smart India Hackathon 2025 finals**.
+I study Information Technology at Heritage Institute of Technology in Kolkata. I enjoy working across the stack, but my favorite part is figuring out what happens behind the screen, from how an API handles a request to how an app keeps working offline.
 
-[Read the MAITRI case study →](https://satyanshdubey.vercel.app/projects/maitri)
-
-## More projects
-
-| Project | What you can do | Explore |
-| :--- | :--- | :--- |
-| **JanSetu · जनसेतु** | Browse government schemes in Hindi or English and check eligibility requirements. | [Demo](https://jansetu-iota-taupe.vercel.app/) · [Code](https://github.com/Satyansh-edith/jansetu) |
-| **PLUTO** | Inspect suspicious websites in an isolated browser and review AI-generated threat assessments. | [Demo](https://plutopuss.vercel.app/) · [Code](https://github.com/Satyansh-edith/plutopuss) |
-| **Habbit** | Track habits alongside journal entries and look for patterns in your mood and routines. | [Demo](https://habbit-gilt-two.vercel.app/) · [Code](https://github.com/Satyansh-edith/Habbit_Tracker_NeoBrutal) |
+I’m especially interested in AI, machine learning, and backend design. Hackathons are where I get to explore those interests with a team and a ticking clock.
 
 ## My tech stack
 
