@@ -2,10 +2,9 @@
   <a href="https://satyanshdubey.vercel.app/"><img src="./assets/orbital.gif" alt="Satyansh Dubey — animated orbital terminal" width="100%" /></a>
 </p>
 
-<h1 align="center">Hi, I’m Satyansh Dubey</h1>
-
 <p align="center">
-  Full-stack developer in Kolkata · 7× hackathon winner · Smart India Hackathon 2025 finalist
+  <strong>“Just one more commit,” I said at 11:58 PM.</strong><br>
+  The birds are reviewing my code now. 🐦
 </p>
 
 <p align="center">
@@ -13,13 +12,7 @@
   <a href="https://www.linkedin.com/in/satyansh-dubey-351714333/">LinkedIn</a>
 </p>
 
-## About me
-
-I study Information Technology at Heritage Institute of Technology in Kolkata. I enjoy working across the stack, but my favorite part is figuring out what happens behind the screen, from how an API handles a request to how an app keeps working offline.
-
-I’m especially interested in AI, machine learning, and backend design. Hackathons are where I get to explore those interests with a team and a ticking clock.
-
-## My tech stack
+<h2 align="center">🛠️ My tech stack</h2>
 
 <div align="center">
 
@@ -54,13 +47,11 @@ I’m especially interested in AI, machine learning, and backend design. Hackath
   </p>
 </div>
 
-I use **SQLAlchemy** for database access in Python and **Playwright** for browser automation.
-
-## My digital footprint
+<h2 align="center">📈 My digital footprint</h2>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Satyansh-edith&theme=github_dark" alt="GitHub profile summary" width="100%" />
 
-### Contribution snake
+<h2 align="center">🐍 Contribution snake</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Satyansh-edith/Satyansh-edith/output/snake-dark.svg" />
