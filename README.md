@@ -21,12 +21,12 @@
 
 <p align="center">
   <strong>Frontend</strong><br>
-  <img src="./assets/stack-frontend.svg" width="300" alt="HTML, CSS, React, Next.js, Tailwind CSS">
+  <img src="./assets/stack-frontend.svg" width="360" alt="HTML, CSS, React, Next.js, Tailwind CSS, Three.js">
 </p>
 
 <p align="center">
   <strong>Backend</strong><br>
-  <img src="./assets/stack-backend.svg" width="180" alt="Node.js, Express, FastAPI">
+  <img src="./assets/stack-backend.svg" width="240" alt="Node.js, Express, FastAPI, SQLAlchemy">
 </p>
 
 <p align="center">
@@ -36,12 +36,17 @@
 
 <p align="center">
   <strong>Cloud &amp; deployment</strong><br>
-  <img src="./assets/stack-cloud.svg" width="180" alt="Docker, AWS, Vercel">
+  <img src="./assets/stack-cloud.svg" width="240" alt="Docker, AWS, Vercel, Cloudflare">
 </p>
 
 <p align="center">
   <strong>Version control &amp; CI/CD</strong><br>
   <img src="./assets/stack-version.svg" width="180" alt="Git, GitHub, GitHub Actions">
+</p>
+
+<p align="center">
+  <strong>Build, linting &amp; testing</strong><br>
+  <img src="./assets/stack-build.svg" width="300" alt="Vite, npm, PostCSS, ESLint, Playwright">
 </p>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Satyansh-edith&theme=github_dark" alt="GitHub profile summary" width="100%" />
